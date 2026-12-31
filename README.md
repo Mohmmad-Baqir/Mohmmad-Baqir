@@ -31,3 +31,10 @@ Offline-first, multi-tenant clinic management that keeps working through power a
 **Apps** &nbsp;Flutter · React · React Native · TypeScript<br>
 **Data** &nbsp;PostgreSQL · MySQL · SQLite · MongoDB · Redis<br>
 **Ops** &nbsp;Docker · GitHub Actions · Nginx
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="GitHub activity and top languages" src="assets/stats-light.svg" width="100%">
+</picture>

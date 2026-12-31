@@ -1,16 +1,33 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Mohammed Baqir: I build reliable backend systems, and the apps that run on top of them." src="assets/header-light.svg" width="100%">
+</picture>
 
-<!--
-**Mohmmad-ow/Mohmmad-ow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer at Iraq Cell, working mostly in **Go** and **Laravel**, with **Flutter** and **React** on the front. Right now I'm building authentication and audit infrastructure for a government correspondence platform. Valedictorian of Software Engineering at the University of Babylon. Based in Karbala, open to relocation.
 
-Here are some ideas to get you started:
+**[Portfolio](https://mohmmad-ow.github.io/portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/mohmmad-baqir-al-jabur-94570b226/)** &nbsp;·&nbsp; **[CV](https://github.com/Mohmmad-ow/portfolio/raw/master/src/assets/CV/resume.pdf)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+### Selected work
+
+**[Pharmacy Manager](https://github.com/Mohmmad-ow/pharmacy-manager)** &nbsp;<code>Flutter</code> <code>SQLCipher</code> <code>Go</code><br>
+An offline point of sale for independent pharmacies in Iraq, on Android and Windows, in Arabic and English. Sales survive power cuts, and search across 20,000 medicines takes under 100 ms. [Showcase →](https://mohmmad-ow.github.io/pharmacy-manager/showcase/)
+
+**[MusicBox](https://github.com/Mohmmad-ow/MusicBox)** &nbsp;<code>Go</code> <code>React Native</code> <code>Expo</code><br>
+A self-hosted music server and the Android player that goes with it, with background download jobs, careful song matching and real media controls. [Case study →](https://claude.ai/artifact/1GrHpQWCu4T2j5G6CbuvDP)
+
+**[SwiftScout](https://github.com/Mohmmad-ow/SwiftScout)** &nbsp;<code>Go</code> <code>Python</code> <code>Gemini</code><br>
+A hiring platform that uses AI to parse resumes, run interviews and evaluate candidates, built from Go and Python services.
+
+**ClinicManager IQ** &nbsp;<code>Go</code> <code>PostgreSQL</code> <code>Flutter</code> &nbsp;<sub>in progress</sub><br>
+Offline-first, multi-tenant clinic management that keeps working through power and internet outages.
+
+<br>
+
+### Toolbox
+
+**Backend** &nbsp;Go · PHP / Laravel · Python / FastAPI · Node.js<br>
+**Apps** &nbsp;Flutter · React · React Native · TypeScript<br>
+**Data** &nbsp;PostgreSQL · MySQL · SQLite · MongoDB · Redis<br>
+**Ops** &nbsp;Docker · GitHub Actions · Nginx

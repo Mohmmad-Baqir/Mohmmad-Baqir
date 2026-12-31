@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Mohammed Baqir, Software Developer">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#18181b" fill-opacity="0.08"/></pattern>
+    <radialGradient id="w" cx="0.86" cy="0.1" r="0.55"><stop offset="0" stop-color="#e8703a" stop-opacity="0.22"/><stop offset="1" stop-color="#e8703a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="f" x1="0" x2="0" y1="0" y2="1"><stop offset="0.55" stop-color="#fbfaf8" stop-opacity="0"/><stop offset="1" stop-color="#fbfaf8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="#fbfaf8"/>
+  <rect width="1200" height="300" rx="18" fill="url(#g)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#w)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#f)"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#71717a" letter-spacing="1">
+    <text x="64" y="76">~/mohmmad-ow</text>
+  </g>
+  <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="62" y="160" font-size="62" font-weight="650" fill="#18181b" letter-spacing="-1.5">Mohammed Baqir</text>
+    <text x="64" y="212" font-size="23" fill="#52525b">I build reliable backend systems, and the apps that run on top of them.</text>
+  </g>
+  <rect x="64" y="244" width="40" height="3" rx="1.5" fill="#d9622b"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#71717a" letter-spacing="0.5">
+    <text x="120" y="250">Software Developer · Iraq Cell · Karbala, Iraq</text>
+  </g>
+</svg>

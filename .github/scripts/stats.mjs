@@ -32,6 +32,7 @@ async function load() {
       repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
         totalCount
         nodes {
+          name
           stargazerCount
           languages(first: 10, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name color } } }
         }
@@ -39,16 +40,21 @@ async function load() {
     }
   }`, { login: user });
   const u = data.user;
-  const bytes = new Map();
+  // Each repository gets an equal vote, split by its share of each language, so one
+  // repository with a lot of bundled or generated code can't drown out the rest.
+  const share = new Map();
   for (const repo of u.repositories.nodes) {
-    for (const { size, node } of repo.languages.edges) {
-      if (SKIP_LANGUAGES.has(node.name)) continue;
-      const prev = bytes.get(node.name) ?? [0, node.color ?? "#888888"];
-      bytes.set(node.name, [prev[0] + size, prev[1]]);
+    const edges = repo.languages.edges.filter((e) => !SKIP_LANGUAGES.has(e.node.name));
+    const repoTotal = edges.reduce((a, e) => a + e.size, 0);
+    if (!repoTotal) continue;
+    console.log(repo.name, edges.map((e) => `${e.node.name} ${Math.round((e.size / repoTotal) * 100)}%`).join(", "));
+    for (const { size, node } of edges) {
+      const prev = share.get(node.name) ?? [0, node.color ?? "#888888"];
+      share.set(node.name, [prev[0] + size / repoTotal, prev[1]]);
     }
   }
-  const total = [...bytes.values()].reduce((a, [s]) => a + s, 0) || 1;
-  const languages = [...bytes.entries()]
+  const total = [...share.values()].reduce((a, [s]) => a + s, 0) || 1;
+  const languages = [...share.entries()]
     .sort((a, b) => b[1][0] - a[1][0]).slice(0, 5)
     .map(([name, [size, color]]) => [name, (size / total) * 100, color]);
   const shown = languages.reduce((a, l) => a + l[1], 0);

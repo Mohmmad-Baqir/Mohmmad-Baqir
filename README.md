@@ -5,19 +5,19 @@
 
 I'm a software developer at Iraq Cell, working mostly in **Go** and **Laravel**, with **Flutter** and **React** on the front. Right now I'm building authentication and audit infrastructure for a government correspondence platform. Valedictorian of Software Engineering at the University of Babylon. Based in Karbala, open to relocation.
 
-**[Portfolio](https://mohmmad-ow.github.io/portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/mohmmad-baqir-al-jabur-94570b226/)** &nbsp;·&nbsp; **[CV](https://github.com/Mohmmad-ow/portfolio/raw/master/src/assets/CV/resume.pdf)**
+**[Portfolio](https://mohmmad-baqir.github.io/portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/mohmmad-baqir-al-jabur-94570b226/)** &nbsp;·&nbsp; **[CV](https://github.com/Mohmmad-Baqir/portfolio/raw/master/src/assets/CV/resume.pdf)**
 
 <br>
 
 ### Selected work
 
-**[Pharmacy Manager](https://github.com/Mohmmad-ow/pharmacy-manager)** &nbsp;<code>Flutter</code> <code>SQLCipher</code> <code>Go</code><br>
-An offline point of sale for independent pharmacies in Iraq, on Android and Windows, in Arabic and English. Sales survive power cuts, and search across 20,000 medicines takes under 100 ms. [Showcase →](https://mohmmad-ow.github.io/pharmacy-manager/showcase/)
+**[Pharmacy Manager](https://github.com/Mohmmad-Baqir/pharmacy-manager)** &nbsp;<code>Flutter</code> <code>SQLCipher</code> <code>Go</code><br>
+An offline point of sale for independent pharmacies in Iraq, on Android and Windows, in Arabic and English. Sales survive power cuts, and search across 20,000 medicines takes under 100 ms. [Showcase →](https://mohmmad-baqir.github.io/pharmacy-manager/showcase/)
 
-**[MusicBox](https://github.com/Mohmmad-ow/MusicBox)** &nbsp;<code>Go</code> <code>React Native</code> <code>Expo</code><br>
+**[MusicBox](https://github.com/Mohmmad-Baqir/MusicBox)** &nbsp;<code>Go</code> <code>React Native</code> <code>Expo</code><br>
 A self-hosted music server and the Android player that goes with it, with background download jobs, careful song matching and real media controls. [Case study →](https://claude.ai/artifact/1GrHpQWCu4T2j5G6CbuvDP)
 
-**[SwiftScout](https://github.com/Mohmmad-ow/SwiftScout)** &nbsp;<code>Go</code> <code>Python</code> <code>Gemini</code><br>
+**[SwiftScout](https://github.com/Mohmmad-Baqir/SwiftScout)** &nbsp;<code>Go</code> <code>Python</code> <code>Gemini</code><br>
 A hiring platform that uses AI to parse resumes, run interviews and evaluate candidates, built from Go and Python services.
 
 **ClinicManager IQ** &nbsp;<code>Go</code> <code>PostgreSQL</code> <code>Flutter</code> &nbsp;<sub>in progress</sub><br>

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="GitHub stats: 77 commits, last 12 months, 28 pull requests, 26 public repositories, 12 stars earned; top languages JavaScript, TypeScript, Go, Python, EJS">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="GitHub stats: 78 commits, last 12 months, 28 pull requests, 26 public repositories, 12 stars earned; top languages JavaScript, TypeScript, Go, Python, EJS">
   <rect width="1200" height="300" rx="18" fill="#0b0b0c"/>
   <rect x="0.5" y="0.5" width="1199" height="299" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
   <text x="64" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#71717a" letter-spacing="1">github activity</text>
   <text x="640" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#71717a" letter-spacing="1">top languages</text>
   <line x1="590" y1="44" x2="590" y2="256" stroke="#ffffff" stroke-opacity="0.08"/>
-    <text x="64" y="112" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#f4f4f5" letter-spacing="-1">77</text>
+    <text x="64" y="112" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#f4f4f5" letter-spacing="-1">78</text>
     <text x="65" y="140" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#a1a1aa">commits, last 12 months</text>
     <text x="294" y="112" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#f4f4f5" letter-spacing="-1">28</text>
     <text x="295" y="140" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#a1a1aa">pull requests</text>
